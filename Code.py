@@ -95,8 +95,6 @@ plt.savefig("county_forfeitures_bar_graph.png", dpi=300)
 #################Task 3#########################
 #Put task 3 code before the plt.show() command to display the graph
 
-################# Task 3 #########################
-
 #compare the number of forfeiture cases to the average
 #amount of money forfeited per case in each county
 
@@ -283,6 +281,3 @@ else:
 plt.show()
 
 
-
-
-plt.show()
