@@ -88,27 +88,28 @@ Total Money Forfeited by Year:
 
 
 **Question 2**
-1   Polk County-$5.5 million
 
-2   Scott County-$2.2 million
+Top ten counties by total money forfeited in Iowa:
 
-3   Black Hawk County-$1.8 million
+Polk County-$5.5 million
 
-4   Pottawattamie County-$1.05 million
+Scott County-$2.2 million
 
-5   Wapello County-$900,000
+Black Hawk County-$1.8 million
 
-6   Dubuque County-$875,000
+Pottawattamie County-$1.05 million
 
-7   Story County-$710,000
+Wapello County-$900,000
 
-8   Woodbury County-$610,000
+Dubuque County-$875,000
 
-9   Cerro Gordo County-$580,000
+Story County-$710,000
 
-10  Johnson County-$550,000
+Woodbury County-$610,000
 
-From the results gathered from the graph shows that Polk County had by far the highest amount of money forfeited, totaling approximately $5.5 million. Scott and Black Hawk counties ranked second and third. The remaining counties had considerably lower totals, generally below $1.1 million. Overall, the data shows that money forfeitures were heavily concentrated in a few counties, especially Polk County.
+Cerro Gordo County-$580,000
+
+Johnson County-$550,000
 
 
 **Question 3**
@@ -143,6 +144,7 @@ Our results show that the total amount of money forfeited in Iowa changed signif
 
 **Question 2**
 
+From the results gathered from the graph shows that Polk County had by far the highest amount of money forfeited, totaling approximately $5.5 million. Scott and Black Hawk counties ranked second and third. The remaining counties had considerably lower totals, generally below $1.1 million. Overall, the data shows that money forfeitures were heavily concentrated in a few counties, especially Polk County.
 
 **Question 3**
 
