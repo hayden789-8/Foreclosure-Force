@@ -86,12 +86,47 @@ Total Money Forfeited by Year:
  <img width="479" height="407" alt="image" src="https://github.com/user-attachments/assets/9a16ce5d-3bac-4dda-b508-a25d76717615" />
 
 
+
+**Question 2**
+
+
+**Question 3**
+
+Table 1. Observed and Expected County Frequencies
+Category	Observed	Expected
+Low cases, low average	26	22
+Low cases, high average	18	22
+High cases, low average	18	22
+High cases, high average	26	22
+Total	88	88
+
+Table 2. Linear Regression and Chi-Squared Test Results
+Statistical measurement	Result
+Linear regression slope	-0.1464
+Y-intercept	4207.6049
+R²	0.000035
+Chi-squared statistic	2.9091
+Degrees of freedom	1
+P-value	0.0881
+Significance level	0.05
+Hypothesis decision	Fail to reject \(H_0\)
+
+<img width="899" height="497" alt="image" src="https://github.com/user-attachments/assets/03e7f310-7aac-4bf3-be6b-37489a6c3302" />
+
  
 **Answering Our Questions**:
 
 **Question 1**: 
 
 Our results show that the total amount of money forfeited in Iowa changed significantly between 2017 and 2026. The highest amount was recorded in 2022, with $2.46 million forfeited, while the lowest amount was recorded in 2025, with $1.33 million. Forfeiture totals increased overall from 2017 to 2019, decreased in 2020, and reached their highest point in 2022. After 2022, the total amount decreased, with a small increase in 2026. Overall, the results show that forfeiture amounts fluctuate from year to year and don't follow distinct trends. From our results, we can conclude that the total amount of money forfeited in Iowa varies between the years. This information will help counties understand state wide forfeiture trends and compare them with their own forfeiture amounts. Counties should investigate why 2022 had the highest total and determine what to changes in their own counties. These changes may involve changes in enforcement activity, total case number amounts, or other factors. Counties can also use these results to better understand trend in forfeiture amounts and improve county planning. 
+
+**Question 2**
+
+
+**Question 3**
+
+The scatter plot and line of best fit were used to determine whether counties with more forfeiture cases tend to have higher average forfeiture amounts. The trendline showed a very weak negative relationship, with an R² value close to zero. A chi-squared test was then performed by separating counties into high and low categories based on their median values. The test resulted in a p-value of 0.0881, which was greater than the significance level of 0.05. Therefore, we failed to reject the null hypothesis. Overall, the results suggest that counties with more forfeiture cases do not necessarily have higher average forfeiture amounts.
+
 **Conclusions**:
 
 
