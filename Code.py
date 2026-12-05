@@ -46,6 +46,34 @@ plt.tight_layout()
 
 #completed line graph
 
+#graph 2
+#group forfeiture cases by fiscal year closed and count number of IDs
+yearly_cases=data.groupby("fiscal_year_closed")["case_id"].nunique()
+
+#number forfeiture cases closed each year
+print("\nTotal Forfeiture Cases Closed by Year:")
+for year,cases in yearly_cases.items():
+    print(f"{year:.0f}: {cases:,} cases")
+
+plt.figure()
+
+#bar graph with fiscal years on the x-axis/number of cases on the y-axis
+plt.bar(yearly_cases.index,yearly_cases.values,color="steelblue",edgecolor="black")
+
+#title/axis labels 
+plt.title("Number of Forfeiture Cases Closed in Iowa (2017-2026)")
+plt.xlabel("Fiscal Year Closed")
+plt.ylabel("Number of Cases Closed")
+
+#fiscal year from 2017-2026 x-axis
+plt.xticks(range(2017,2027))
+
+#horizontal gridlines
+plt.grid(axis="y")
+
+#spacing
+plt.tight_layout()
+
 
 
 ################# 2 #########################
