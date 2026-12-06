@@ -83,7 +83,10 @@ Total Money Forfeited by Year:
 
 
 
- <img width="479" height="407" alt="image" src="https://github.com/user-attachments/assets/9a16ce5d-3bac-4dda-b508-a25d76717615" />
+ <img width="479" height="407" alt="image" src="https://github.com/user-attachments/assets/9a16ce5d-3bac-4dda-b508-a25d76717615" />\
+
+ <img width="1912" height="943" alt="image" src="https://github.com/user-attachments/assets/008924c4-de21-4870-8f20-caac55d65bf4" />
+
 
 
 
@@ -146,6 +149,7 @@ Our results show that the total amount of money forfeited in Iowa changed signif
 
 From the results gathered from the graph shows that Polk County had by far the highest amount of money forfeited, totaling approximately $5.5 million. Scott and Black Hawk counties ranked second and third. The remaining counties had considerably lower totals, generally below $1.1 million. Overall, the data shows that money forfeitures were heavily concentrated in a few counties, especially Polk County.
 
+
 **Question 3**
 
 The scatter plot and line of best fit were used to determine whether counties with more forfeiture cases tend to have higher average forfeiture amounts. The trendline showed a very weak negative relationship, with an R² value close to zero. A chi-squared test was then performed by separating counties into high and low categories based on their median values. The test resulted in a p-value of 0.0881, which was greater than the significance level of 0.05. Therefore, we failed to reject the null hypothesis. Overall, the results suggest that counties with more forfeiture cases do not necessarily have higher average forfeiture amounts.
@@ -158,3 +162,4 @@ State of Iowa - State of Iowa Forfeiture Cases
 https://catalog.data.gov/dataset/state-of-iowa-forfeiture-cases
 from_hint=eyJzb3J0IjoicmVsZXZhbmNlIiwicSI6Im1vbmV5Iiwic3BhdGlhbF9maWx0ZXIiOiIiLCJoYXNfZG93bmxvYWQiOiJ0cnVlIn0%3D
 
+ https://catalog.data.gov/dataset/state-of-iowa-forfeiture-cases from_hint=eyJzb3J0IjoicmVsZXZhbmNlIiwicSI6Im1vbmV5Iiwic3BhdGlhbF9maWx0ZXIiOiIiLCJoYXNfZG93bmxvYWQiOiJ0cnVlIn0%3D
